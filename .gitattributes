@@ -1,0 +1,4 @@
+# Preserve byte-exact package contents on every platform.
+* text=auto eol=lf
+*.skill binary
+*.zip binary
